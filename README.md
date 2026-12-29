@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة valohai_local_run للغة APL
 
 مكتبة valohai_local_run للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `valohai_local_run`.
